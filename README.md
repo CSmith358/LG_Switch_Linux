@@ -39,7 +39,6 @@ Example output:
  xrandr | grep " connected"
 DisplayPort-2 connected primary 1920x1080+1920+0 (normal left inverted right x axis y axis) 697mm x 392mm
 HDMI-A-0 connected 1920x1080+0+164 (normal left inverted right x axis y axis) 531mm x 299mm
-
 ```
 
 Then edit:
