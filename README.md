@@ -53,6 +53,9 @@ Then edit:
 
 For `side_y`, arrange the monitors how you like in Display settings, and run the command once in 4k and once in 1080p. You may need to adjust slightly with scaling on.
 
-## Limitations
-- Assumes a two-monitor layout. Other displays may be turned off when the fix runs
-- Only tested on my hardware
+## Notes
+- Built with AI assitance
+- Assumes a two-monitor layout. Other displays may be turned off when the fix runs.
+- Both monitors must be on and connected to work
+- Only tested on my hardware (Linux Mint 22.3, Cinnamon 6.6.9)
+
