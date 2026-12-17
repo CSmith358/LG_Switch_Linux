@@ -1,0 +1,4 @@
+[Desktop Entry]
+Type=Application
+Name=LG watcher
+Exec=sh -c "exec ~/.local/bin/lgwatch.py"
