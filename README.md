@@ -1,4 +1,4 @@
-# lgwatch
+# LG Switch Linux
 
 Automatically fixes display layout and scaling on Linux Mint Cinnamon when an LG dual-mode monitor switches between 4K and 1080p.
 
